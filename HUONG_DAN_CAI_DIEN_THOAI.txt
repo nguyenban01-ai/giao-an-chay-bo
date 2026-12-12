@@ -1,0 +1,57 @@
+======================================================================
+HƯỚNG DẪN ĐƯA APP LÊN GITHUB PAGES MIỄN PHÍ & CÀI LÊN ĐIỆN THOẠI (PWA)
+Ứng dụng: Giáo Án Chạy Bộ 4 Trụ Cột
+======================================================================
+
+Vì ứng dụng là PWA (Progressive Web App) thuần HTML/CSS/JS, bạn có thể
+đưa lên GitHub Pages HOÀN TOÀN MIỄN PHÍ trong 3 phút để mở trên điện
+thoại Android / iPhone và cài thành App chạy OFFLINE (không cần sóng
+khi chạy trên đường mòn / rừng núi).
+
+----------------------------------------------------------------------
+PHẦN 1: ĐẨY THƯ MỤC LÊN GITHUB PAGES (MIỄN PHÍ TRỌN ĐỜI)
+----------------------------------------------------------------------
+Bước 1: Đăng nhập (hoặc tạo tài khoản miễn phí) tại https://github.com
+Bước 2: Bấm dấu "+" góc trên bên phải -> chọn "New repository".
+        - Đặt tên kho (Repository name), ví dụ: giao-an-chay-bo-4-tru-cot
+        - Chọn chế độ: Public
+        - Bấm "Create repository".
+Bước 3: Bấm liên kết "uploading an existing file" ngay trên màn hình.
+        - Mở thư mục "1211_App_Giao_An_Chay_Bo_V01" trên máy tính.
+        - Chọn toàn bộ các file và thư mục bên trong gồm:
+          index.html, manifest.json, service-worker.js, thư mục css/,
+          thư mục js/, thư mục assets/
+        - Kéo thả toàn bộ vào trình duyệt GitHub -> bấm "Commit changes".
+Bước 4: Bật GitHub Pages:
+        - Vào tab "Settings" của kho vừa tạo -> chọn mục "Pages" ở cột trái.
+        - Tại phần "Branch": chọn "main", thư mục "/ (root)" -> bấm "Save".
+        - Chờ khoảng 1–2 phút rồi tải lại trang: bạn sẽ thấy đường link dạng:
+          https://<ten-tai-khoan>.github.io/giao-an-chay-bo-4-tru-cot/
+
+----------------------------------------------------------------------
+PHẦN 2: CÀI LÊN MÀN HÌNH CHÍNH ĐIỆN THOẠI (DÙNG NHƯ APP THẬT OFFLINE)
+----------------------------------------------------------------------
+A. TRÊN ĐIỆN THOẠI ANDROID (Trình duyệt Google Chrome):
+   1. Mở đường link GitHub Pages bằng Chrome.
+   2. Chờ 3 giây để ứng dụng tải xong và lưu bộ nhớ đệm Offline.
+   3. Bấm nút "📲 Cài App" trên thanh tiêu đề, HOẶC bấm dấu 3 chấm (⋮)
+      góc trên bên phải -> chọn "Thêm vào màn hình chính" (Install App).
+   4. Xác nhận "Cài đặt" -> Biểu tượng xanh rừng núi sẽ xuất hiện ngay
+      trên màn hình chính như một ứng dụng độc lập!
+
+B. TRÊN ĐIỆN THOẠI IPHONE / IPAD (Trình duyệt Safari):
+   1. Mở đường link GitHub Pages bằng trình duyệt Safari (bắt buộc Safari).
+   2. Bấm nút "Chia sẻ" (hình ô vuông có mũi tên hướng lên ở thanh dưới).
+   3. Cuộn xuống chọn "Thêm vào MH chính" (Add to Home Screen).
+   4. Bấm "Thêm" (Add) ở góc trên bên phải.
+   5. Từ giờ bạn mở trực tiếp từ icon trên màn hình chính — giao diện
+      toàn màn hình và hoạt động bình thường cả khi bật Chế độ máy bay!
+
+----------------------------------------------------------------------
+PHẦN 3: SAO LƯU & ĐỒNG BỘ DỮ LIỆU GIỮA MÁY TÍNH VÀ ĐIỆN THOẠI
+----------------------------------------------------------------------
+- Toàn bộ giáo án và lịch sử đánh dấu được lưu an toàn ngay trên thiết bị.
+- Để chuyển giáo án giữa máy tính và điện thoại (hoặc chia sẻ cho đội nhóm):
+  Vào tab "📅 Lịch Biểu & Xuất Bản" -> bấm "💾 Sao lưu JSON", gửi file
+  .json đó qua Zalo/Email, rồi trên thiết bị kia bấm "📂 Khôi phục JSON".
+======================================================================

@@ -1,0 +1,25 @@
+# Tệp hệ thống & trình soạn thảo
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Thư mục tạm, bản build phụ & log
+node_modules/
+dist/
+build/
+tmp/
+temp/
+*.log
+
+# Dữ liệu sao lưu cá nhân & bí mật (tuyệt đối không đẩy lên GitHub công khai)
+.env
+.env.*
+*.key
+*.pem
+SaoLuu_*.json
+backup_*/

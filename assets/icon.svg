@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#143D30"/>
+      <stop offset="100%" stop-color="#276953"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7C948"/>
+      <stop offset="100%" stop-color="#E08E26"/>
+    </linearGradient>
+    <linearGradient id="mtn1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3C8D70"/>
+      <stop offset="100%" stop-color="#194B3B"/>
+    </linearGradient>
+    <linearGradient id="mtn2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F5946"/>
+      <stop offset="100%" stop-color="#0E2E24"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="364" cy="146" r="56" fill="url(#sun)" opacity="0.95"/>
+  <!-- Mountain back -->
+  <path d="M40 410 L195 190 L325 355 L385 275 L472 410 Z" fill="url(#mtn1)"/>
+  <!-- Mountain front & snow/ridge highlight -->
+  <path d="M40 410 L145 275 L235 375 L335 235 L472 410 Z" fill="url(#mtn2)"/>
+  <path d="M195 190 L228 232 L205 232 L195 215 L178 242 L162 238 Z" fill="#E8F5EE" opacity="0.85"/>
+  <!-- Winding trail path -->
+  <path d="M150 430 C215 390, 295 395, 260 345 C235 310, 315 295, 335 235" fill="none" stroke="#F7C948" stroke-width="14" stroke-linecap="round" stroke-dasharray="22 16"/>
+  <!-- 4 Pillar Dots at bottom -->
+  <circle cx="176" cy="454" r="10" fill="#7CE0B6"/>
+  <circle cx="228" cy="454" r="10" fill="#F7C948"/>
+  <circle cx="280" cy="454" r="10" fill="#74C7EC"/>
+  <circle cx="332" cy="454" r="10" fill="#C4B5FD"/>
+  <!-- Minimal stylized runner silhouette -->
+  <g fill="#FFFFFF" transform="translate(108, 102) scale(1.15)">
+    <circle cx="72" cy="24" r="16"/>
+    <path d="M58 46 C66 42, 78 44, 84 52 L102 68 C106 72, 104 79, 98 80 L76 74 L68 96 L94 114 C99 118, 99 125, 93 128 C88 130, 82 128, 79 124 L54 106 C50 103, 48 97, 50 92 L58 66 L40 74 L26 62 C22 58, 24 51, 30 50 L46 54 Z"/>
+    <path d="M48 98 L34 128 C31 134, 24 136, 19 133 C14 130, 13 123, 16 118 L34 86 Z"/>
+  </g>
+</svg>
